@@ -8,6 +8,15 @@
 #  @date Noviembre 2026
 #  @version 1.0
 
+## @mainpage Documentación y Trazabilidad - OCY1102 (Guía 3.4.2)
+#  @section intro Introducción
+#  Este sitio se genera automáticamente con Doxygen a partir de los comentarios
+#  del código en cada ejecución del pipeline de Jenkins.
+#  @section autor Estudiante
+#  Martina Norambuena - Ciberseguridad en desarrollo (EA 3).
+#  @section flujo Pipeline de documentación
+#  Build → Test → Generate Documentation → Version Control → Deploy.
+
 from flask import Flask, jsonify, request
 
 
