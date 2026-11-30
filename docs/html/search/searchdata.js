@@ -1,10 +1,11 @@
 var indexSectionsWithContent =
 {
-  0: "acdghpt",
+  0: "234acdeghiopty",
   1: "at",
   2: "at",
   3: "cgt",
-  4: "adhp"
+  4: "adhp",
+  5: "234dgoty"
 };
 
 var indexSectionNames =
@@ -13,7 +14,8 @@ var indexSectionNames =
   1: "namespaces",
   2: "files",
   3: "functions",
-  4: "variables"
+  4: "variables",
+  5: "pages"
 };
 
 var indexSectionLabels =
@@ -22,6 +24,7 @@ var indexSectionLabels =
   1: "Espacios de nombres",
   2: "Archivos",
   3: "Funciones",
-  4: "Variables"
+  4: "Variables",
+  5: "Páginas"
 };
 

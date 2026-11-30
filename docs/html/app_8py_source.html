@@ -80,52 +80,54 @@ $(document).ready(function() { init_codefold(0); });
 <div class="contents">
 <a href="app_8py.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno"><a class="line" href="namespaceapp.html">    1</a></span> </div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">from</span> flask <span class="keyword">import</span> Flask, jsonify, request</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
-<div class="foldopen" id="foldopen00018" data-start="" data-end="">
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="namespaceapp.html#a63ca38562d9c51475e3ce04583a9f22a">   18</a></span><span class="keyword">def </span><a class="code hl_function" href="namespaceapp.html#a63ca38562d9c51475e3ce04583a9f22a">crear_app</a>():</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    aplicacion = Flask(__name__)</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="preprocessor">@aplicacion.route(&quot;/&quot;)</span></div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">def </span>index():</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <span class="keywordflow">return</span> (</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>            <span class="stringliteral">&quot;&lt;h1&gt;Servicio de Documentación y Trazabilidad&lt;/h1&gt;&quot;</span></div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>            <span class="stringliteral">&quot;&lt;p&gt;Proyecto de ejemplo para la guía 3.4.2 - OCY1102.&lt;/p&gt;&quot;</span></div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>            <span class="stringliteral">&quot;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;/saludo?nombre=Martina&#39;&gt;/saludo?nombre=Martina&lt;/a&gt;&lt;/li&gt;&quot;</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>            <span class="stringliteral">&quot;&lt;li&gt;&lt;a href=&#39;/health&#39;&gt;/health&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&quot;</span></div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        )</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="preprocessor">@aplicacion.route(&quot;/saludo&quot;)</span></div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    </div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">def </span>saludo():</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        nombre = request.args.get(<span class="stringliteral">&quot;nombre&quot;</span>, <span class="stringliteral">&quot;Mundo&quot;</span>) <span class="keywordflow">or</span> <span class="stringliteral">&quot;Mundo&quot;</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <span class="keywordflow">return</span> jsonify({<span class="stringliteral">&quot;mensaje&quot;</span>: generar_saludo(nombre), <span class="stringliteral">&quot;nombre&quot;</span>: nombre})</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">from</span> flask <span class="keyword">import</span> Flask, jsonify, request</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="" data-end="">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="namespaceapp.html#a63ca38562d9c51475e3ce04583a9f22a">   27</a></span><span class="keyword">def </span><a class="code hl_function" href="namespaceapp.html#a63ca38562d9c51475e3ce04583a9f22a">crear_app</a>():</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    aplicacion = Flask(__name__)</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="preprocessor">@aplicacion.route(&quot;/&quot;)</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">def </span>index():</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keywordflow">return</span> (</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>            <span class="stringliteral">&quot;&lt;h1&gt;Servicio de Documentación y Trazabilidad&lt;/h1&gt;&quot;</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            <span class="stringliteral">&quot;&lt;p&gt;Proyecto de ejemplo para la guía 3.4.2 - OCY1102.&lt;/p&gt;&quot;</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            <span class="stringliteral">&quot;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;/saludo?nombre=Martina&#39;&gt;/saludo?nombre=Martina&lt;/a&gt;&lt;/li&gt;&quot;</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>            <span class="stringliteral">&quot;&lt;li&gt;&lt;a href=&#39;/health&#39;&gt;/health&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&quot;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        )</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="preprocessor">@aplicacion.route(&quot;/health&quot;)</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="preprocessor">@aplicacion.route(&quot;/saludo&quot;)</span></div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">def </span>health():</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <span class="keywordflow">return</span> jsonify({<span class="stringliteral">&quot;status&quot;</span>: <span class="stringliteral">&quot;ok&quot;</span>, <span class="stringliteral">&quot;version&quot;</span>: <span class="stringliteral">&quot;1.0&quot;</span>})</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordflow">return</span> aplicacion</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keyword">def </span>saludo():</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        nombre = request.args.get(<span class="stringliteral">&quot;nombre&quot;</span>, <span class="stringliteral">&quot;Mundo&quot;</span>) <span class="keywordflow">or</span> <span class="stringliteral">&quot;Mundo&quot;</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordflow">return</span> jsonify({<span class="stringliteral">&quot;mensaje&quot;</span>: generar_saludo(nombre), <span class="stringliteral">&quot;nombre&quot;</span>: nombre})</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
-</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="foldopen" id="foldopen00053" data-start="" data-end="">
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="namespaceapp.html#a3cc70b2ed297eabe207d0138f0f56003">   53</a></span><span class="keyword">def </span>generar_saludo(nombre):</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordflow">return</span> <span class="stringliteral">&quot;Hola, {}!&quot;</span>.format(nombre.strip().title())</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="preprocessor">@aplicacion.route(&quot;/health&quot;)</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keyword">def </span>health():</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keywordflow">return</span> jsonify({<span class="stringliteral">&quot;status&quot;</span>: <span class="stringliteral">&quot;ok&quot;</span>, <span class="stringliteral">&quot;version&quot;</span>: <span class="stringliteral">&quot;1.0&quot;</span>})</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
-</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="namespaceapp.html#a675b4ea702c13dc4b8c05f985a25b496">   57</a></span>app = <a class="code hl_function" href="namespaceapp.html#a63ca38562d9c51475e3ce04583a9f22a">crear_app</a>()</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordflow">return</span> aplicacion</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keywordflow">if</span> __name__ == <span class="stringliteral">&quot;__main__&quot;</span>:</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="namespaceapp.html#ab4a362027d4aa3246e0e0f57ebf177b0">   61</a></span>    app.run(host=<span class="stringliteral">&quot;0.0.0.0&quot;</span>, port=5000, debug=<span class="keyword">False</span>)</div>
-<div class="ttc" id="anamespaceapp_html_a63ca38562d9c51475e3ce04583a9f22a"><div class="ttname"><a href="namespaceapp.html#a63ca38562d9c51475e3ce04583a9f22a">app.crear_app</a></div><div class="ttdeci">crear_app()</div><div class="ttdoc">Crea y configura la aplicación Flask.</div><div class="ttdef"><b>Definition</b> <a href="app_8py_source.html#l00018">app.py:18</a></div></div>
+<div class="foldopen" id="foldopen00062" data-start="" data-end="">
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="namespaceapp.html#a3cc70b2ed297eabe207d0138f0f56003">   62</a></span><span class="keyword">def </span>generar_saludo(nombre):</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordflow">return</span> <span class="stringliteral">&quot;Hola, {}!&quot;</span>.format(nombre.strip().title())</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
+</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="namespaceapp.html#a675b4ea702c13dc4b8c05f985a25b496">   66</a></span>app = <a class="code hl_function" href="namespaceapp.html#a63ca38562d9c51475e3ce04583a9f22a">crear_app</a>()</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="keywordflow">if</span> __name__ == <span class="stringliteral">&quot;__main__&quot;</span>:</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="namespaceapp.html#ab4a362027d4aa3246e0e0f57ebf177b0">   70</a></span>    app.run(host=<span class="stringliteral">&quot;0.0.0.0&quot;</span>, port=5000, debug=<span class="keyword">False</span>)</div>
+<div class="ttc" id="anamespaceapp_html_a63ca38562d9c51475e3ce04583a9f22a"><div class="ttname"><a href="namespaceapp.html#a63ca38562d9c51475e3ce04583a9f22a">app.crear_app</a></div><div class="ttdeci">crear_app()</div><div class="ttdoc">Crea y configura la aplicación Flask.</div><div class="ttdef"><b>Definition</b> <a href="app_8py_source.html#l00027">app.py:27</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
