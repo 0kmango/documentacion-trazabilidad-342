@@ -81,7 +81,7 @@ pipeline {
                     sleep 6
                     curl -fsS "$DOC_URL/health"
                     echo
-                    curl -fsS "$DOC_URL/saludo?nombre=Martina"
+                    curl -fsS "$DOC_URL/saludo?nombre=Test"
                 '''
             }
         }
