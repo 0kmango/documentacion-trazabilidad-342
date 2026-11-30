@@ -89,9 +89,12 @@ pipeline {
 
     post {
         always {
+            script {
+                env.BUILD_RESULT = currentBuild.currentResult
+            }
             sh '''
                 printf "Build: #%s\\nResultado: %s\\nFecha: %s\\nDocumentacion: docs/html/index.html\\nRepo: %s\\n" \
-                    "$BUILD_NUMBER" "$BUILD_STATUS" "$(date -u '+%Y-%m-%d %H:%M UTC')" "$REPO" \
+                    "$BUILD_NUMBER" "$BUILD_RESULT" "$(date -u '+%Y-%m-%d %H:%M UTC')" "$REPO" \
                     > notificacion_build.txt
             '''
             archiveArtifacts artifacts: 'docs/html/**,doxygen_warnings.log,notificacion_build.txt,reports/**',

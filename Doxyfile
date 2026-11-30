@@ -23,7 +23,6 @@ EXCLUDE_PATTERNS       = */__pycache__/*
 GENERATE_HTML          = YES
 HTML_OUTPUT            = html
 GENERATE_LATEX         = NO
-GENERATE_MD            = YES
 GENERATE_XML           = NO
 
 SOURCE_BROWSER         = YES
