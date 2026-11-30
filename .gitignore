@@ -2,4 +2,4 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .scannerwork/
-*.log
+# doxygen_warnings.log se versiona como evidencia de la generación de documentación
